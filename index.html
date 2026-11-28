@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Disha H, Computer Science and Engineering student.">
+<title>Disha H | Computer Science Engineer</title>
+<style>
+:root{--bg:#f7f8fc;--ink:#172033;--muted:#657087;--accent:#6657d9;--accent2:#a99ff5;--card:#fff;--line:#e7e9f2}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1100px;margin:auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.brand{font-weight:800;font-size:1.15rem;color:var(--accent)}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+.nav-links a:hover{color:var(--accent)}
+main{max-width:1100px;margin:auto;padding:0 24px}
+.hero{min-height:590px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:48px;padding:76px 0}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.08;letter-spacing:-.05em;margin:14px 0}
+h1 span{color:var(--accent)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 19px;border-radius:12px;background:var(--accent);color:white;font-weight:700}
+.btn.secondary{background:white;color:var(--accent);border:1px solid var(--line)}
+.profile-card{background:linear-gradient(145deg,#e9e6ff,#fff);border:1px solid #e3defe;border-radius:28px;padding:32px;text-align:center;box-shadow:0 22px 55px #30257a12}
+.avatar{width:132px;height:132px;border-radius:50%;margin:0 auto 18px;background:var(--accent);color:white;display:grid;place-items:center;font-size:3rem;font-weight:800;box-shadow:0 12px 30px #6657d944}
+.profile-card h2{margin:8px 0 2px}.profile-card p{margin:0;color:var(--muted)}
+section{padding:64px 0}
+.section-head{margin-bottom:26px}
+.section-head small{color:var(--accent);font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+h2.section-title{font-size:2rem;margin:5px 0}
+.sub{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 24px #1c244008}
+.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.tag{background:#eeecff;color:#5143bd;border-radius:999px;padding:6px 12px;font-size:.86rem;font-weight:650}
+.timeline{border-left:2px solid #d9d4ff;margin-left:8px;padding-left:24px;display:grid;gap:18px}
+.timeline .card{position:relative}
+.timeline .card:before{content:"";position:absolute;left:-32px;top:28px;width:13px;height:13px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.contact{background:#201b49;color:white;border-radius:28px;padding:34px}
+.contact p{color:#d6d2f4}.contact a{color:white;text-decoration:underline;text-underline-offset:4px}
+.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+footer{text-align:center;color:var(--muted);padding:30px 10px;font-size:.9rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:55px 0}.profile-card{max-width:420px}.grid,.contact-grid{grid-template-columns:1fr}.nav-inner{align-items:flex-start;flex-direction:column}.nav-links{gap:12px}.hero{gap:30px}}
+</style>
+</head>
+<body>
+<nav><div class="nav-inner"><a class="brand" href="#home">Disha H.</a><div class="nav-links">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div></div></nav>
+<main>
+<section class="hero" id="home">
+<div>
+<div class="eyebrow">Computer Science & Engineering</div>
+<h1>Hello, I'm <span>Disha H.</span></h1>
+<p class="lead">A final-year Computer Science and Engineering student interested in software development, problem-solving and building user-friendly applications.</p>
+<div class="actions">
+<a class="btn" href="#projects">Explore my work</a>
+<a class="btn secondary" href="mailto:dishaveerashaiva1515@gmail.com">Contact me</a>
+</div>
+</div>
+<div class="profile-card"><div class="avatar">DH</div><h2>Disha H.</h2><p>B.E. Computer Science & Engineering</p><div class="tags" style="justify-content:center"><span class="tag">Java</span><span class="tag">C</span><span class="tag">HTML</span><span class="tag">DBMS</span></div></div>
+</section>
+
+<section id="about">
+<div class="section-head"><small>Get to know me</small><h2 class="section-title">About Me</h2></div>
+<div class="card"><p>I am a final-year Computer Science and Engineering student at BGS Institute of Technology. I have a foundation in Java, SQL, OOP, Python and DBMS, and experience developing academic software projects. I am looking for opportunities to gain industry experience, strengthen my technical skills and contribute to software development projects.</p></div>
+<div class="grid" style="margin-top:18px">
+<div class="card"><h3>Education</h3><p><strong>B.E. – Computer Science and Engineering</strong><br>BGS Institute of Technology · 2023–2027</p><p style="margin-top:8px"><strong>CGPA: 9.14 / 10</strong></p></div>
+<div class="card"><h3>Academic background</h3><p><strong>PUC</strong> · Government PU College, Chikkamagaluru · 2023 · 81%</p><p style="margin-top:8px"><strong>SSLC</strong> · St. Joseph's Girls' High School, Chikkamagaluru · 2021 · 83%</p></div>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-head"><small>What I work with</small><h2 class="section-title">Technical Skills</h2><p class="sub">Technologies and tools listed in my resume.</p></div>
+<div class="grid">
+<div class="card"><h3>Programming languages</h3><div class="tags"><span class="tag">Java</span><span class="tag">C</span></div></div>
+<div class="card"><h3>Web technologies</h3><div class="tags"><span class="tag">HTML</span></div></div>
+<div class="card"><h3>Database & concepts</h3><div class="tags"><span class="tag">DBMS</span><span class="tag">Object-Oriented Programming</span></div></div>
+<div class="card"><h3>Development tools</h3><div class="tags"><span class="tag">Visual Studio Code</span><span class="tag">Eclipse</span></div></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="section-head"><small>Academic work</small><h2 class="section-title">Projects</h2><p class="sub">Software projects focused on practical, user-oriented problems.</p></div>
+<div class="grid">
+<div class="card"><h3>Alumni Management System</h3><p><strong>Web-based platform</strong></p><p style="margin-top:8px">A platform designed to help educational institutions manage alumni records, communication, events, achievements and networking efficiently.</p><div class="tags"><span class="tag">Web application</span><span class="tag">Records management</span></div></div>
+<div class="card"><h3>Expense Monitoring System</h3><p><strong>Software application</strong></p><p style="margin-top:8px">An application designed to help users record, track, categorize and analyze daily expenses to manage their budgets effectively.</p><div class="tags"><span class="tag">Expense tracking</span><span class="tag">Budget management</span></div></div>
+</div>
+</section>
+
+<section id="experience">
+<div class="section-head"><small>Learning & exposure</small><h2 class="section-title">Internship Experience</h2></div>
+<div class="timeline">
+<div class="card"><h3>Cyber Security Intern · Reinfosec</h3><p>Offline internship focused on cybersecurity, with practical exposure to cybersecurity concepts and industry practices.</p></div>
+<div class="card"><h3>Intern · Hindustan Aeronautics Limited (HAL)</h3><p>Offline internship providing practical exposure to a professional technical environment.</p></div>
+<div class="card"><h3>Intern · Interpay</h3><p>Online internship providing exposure to an industry-oriented work environment and professional practices.</p></div>
+</div>
+</section>
+
+<section id="certifications">
+<div class="section-head"><small>Continuous learning</small><h2 class="section-title">Certifications</h2></div>
+<div class="grid">
+<div class="card"><h3>NPTEL – Software Testing</h3><p>Certification in Software Testing.</p></div>
+<div class="card"><h3>NPTEL – Basic Internet of Things (IoT)</h3><p>Certification in the fundamentals of Internet of Things.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<div class="section-head"><small style="color:#c4bcff">Let's connect</small><h2 class="section-title" style="color:white">Contact Me</h2><p>I'm open to opportunities to learn, collaborate and begin my career in the IT industry.</p></div>
+<div class="contact-grid">
+<div><strong>Email</strong><br><a href="mailto:dishaveerashaiva1515@gmail.com">dishaveerashaiva1515@gmail.com</a></div>
+<div><strong>Phone</strong><br><a href="tel:+919148224668">+91 9148224668</a></div>
+<div><strong>LinkedIn</strong><br><a href="https://linkedin.com/in/disha-h-2b860a313" target="_blank" rel="noopener">linkedin.com/in/disha-h-2b860a313</a></div>
+<div><strong>GitHub</strong><br><a href="https://github.com/dishaveerashaiva1515-jpg/desktop-tutorial" target="_blank" rel="noopener">github.com/dishaveerashaiva1515-jpg/desktop-tutorial</a></div>
+</div>
+</div>
+</section>
+</main>
+<footer>© 2026 Disha H. · Personal Portfolio</footer>
+</body>
+</html>
